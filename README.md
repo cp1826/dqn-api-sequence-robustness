@@ -2,6 +2,8 @@
 
 Đồ án NT230, nhóm R15. Nhóm đánh giá độ bền của bộ phát hiện dựa trên chuỗi API bằng dữ liệu mô phỏng. Câu hỏi chính là độ chính xác và tỷ lệ báo động giả thay đổi thế nào khi nhật ký bị mất sự kiện, lặp sự kiện hoặc bị cắt ngắn. Phần DQN minh họa học tăng cường trên chuỗi sự kiện giả lập.
 
+[Nhật ký nghiên cứu 14 ngày](docs/nhat-ky-nghien-cuu.md)
+
 ## Nguồn dữ liệu
 
 | Nguồn | Mục đích |
