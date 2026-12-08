@@ -2,6 +2,8 @@
 
 Phần TV2 chuẩn bị dữ liệu và đánh giá hai bộ phát hiện ngoại tuyến, Random Forest (RF) và GRU. [Nhật ký nghiên cứu của nhóm](../docs/nhat-ky-nghien-cuu.md).
 
+[Hồ sơ bàn giao TV2 cuối ngày 5](ban-giao-ngay-05.md).
+
 ## Dữ liệu và cách chia
 
 Nguồn là bộ đặc trưng chuỗi API được mô tả bởi Zhang, Qi và Wang. Mỗi trace là một chuỗi vector 102 chiều đã qua feature hashing. Nhãn `0` là lành tính và `1` là mã độc. Tái lập thí nghiệm cần bản dữ liệu mà tác giả cấp quyền sử dụng. [Bài báo về dữ liệu và biểu diễn đặc trưng](https://arxiv.org/abs/1907.07352).

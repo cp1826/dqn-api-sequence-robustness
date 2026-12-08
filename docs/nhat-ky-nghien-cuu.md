@@ -9,7 +9,7 @@
 | Nguồn dữ liệu và phạm vi | README đã ghi nguồn Loghub HDFS_v1 để kiểm tra pipeline trên log Hadoop có nhãn, cùng phạm vi của chuỗi sự kiện mô phỏng. [Commit README](https://github.com/cp1826/dqn-api-sequence-robustness/commit/3b27369481d27813afe0752a6d15a140edbd14e0) | TV2 xác nhận nguồn dùng cho từng thí nghiệm và ghi phiên bản, quyền sử dụng cùng định nghĩa nhãn. |
 | Số lượng mẫu | Mục Xử lý Dataset từng ghi 4.500 ở bảng lấy mẫu và 15.000 ở bảng chia tập. Manifest và báo cáo tiền xử lý xác nhận 15.000 mẫu dùng trong thí nghiệm bộ phát hiện. | Đồng bộ con số và phân bố theo tập trong báo cáo. [Data card TV2](../tv2/data_card.md) |
 
-## Tiến độ đã đối chiếu đến ngày 6
+## Tiến độ đã đối chiếu đến ngày 5
 
 Đối chiếu tệp dự án ngày 08/12/2026 theo [kế hoạch v2](ke-hoach-14-ngay-v2.md).
 
@@ -19,8 +19,7 @@
 | Ngày 2 · TV2 | [Mã tiền xử lý](../tv2/day2_preprocess.py) và [báo cáo tiền xử lý](../tv2/audit.json) | Tham số chuẩn hóa được tính từ tập train. Mã SHA-256 của manifest khớp với báo cáo tiền xử lý và hai báo cáo validation. |
 | Ngày 3 · TV2 | [Mã Random Forest](../tv2/day3_train_rf.py) và [báo cáo validation](../tv2/rf_val_report.json) | Accuracy 94,50%, recall mã độc 96,61% và tỷ lệ báo động giả 8,75% trên 2.000 mẫu validation. |
 | Ngày 4 · TV2 | [Mã GRU](../tv2/day4_train_gru.py) và [báo cáo validation](../tv2/gru_val_report.json) | Accuracy 90,35%, recall mã độc 91,82% và tỷ lệ báo động giả 11,91% trên cùng tập validation. |
-| Ngày 5 · TV2 | [Data card](../tv2/data_card.md) và ghi chú bàn giao trong thư mục làm việc | Đã có hồ sơ dữ liệu và kết quả hai bộ phát hiện. Còn cần log chạy lại để xác nhận đầy đủ tiêu chí smoke test của G1. |
-| Ngày 6 · TV3 | Kiểm kê mã nguồn và cấu hình trong thư mục làm việc | Đã có khung DQN, gồm encoder, Q-network, replay buffer và agent, cùng cấu hình và tệp kiểm thử. Trạng thái đã xác minh là có phần triển khai ban đầu. Phần kiểm thử, log huấn luyện và checkpoint còn chờ xác nhận. |
+| Ngày 5 · TV2 | [Data card](../tv2/data_card.md) và [hồ sơ bàn giao G1](../tv2/ban-giao-ngay-05.md) | Đã có hồ sơ dữ liệu và hai báo cáo validation. Báo cáo của cả hai bộ phát hiện xác nhận đã kiểm tra việc nạp lại checkpoint. Kết quả trên tập test tháng 5 còn chờ đánh giá. |
 
 ## Công việc dự kiến theo ngày
 
@@ -47,7 +46,7 @@ Sau mỗi ngày, ghi kết quả thực tế vào mục Nhật ký theo ngày v�
 
 | Mốc | Người giao → Người nhận | Bằng chứng cần ghi | Trạng thái |
 | --- | --- | --- | --- |
-| G1 · Cuối ngày 5 | TV2 → TV3 | Data card, danh sách mẫu theo tập, cấu hình, kết quả smoke test, mô hình đối chứng và ghi chú bàn giao. | Có hồ sơ dữ liệu và báo cáo validation. Chờ xác minh smoke test và bàn giao. |
+| G1 · Cuối ngày 5 | TV2 → TV3 | Data card, danh sách mẫu theo tập, cấu hình, kết quả smoke test, mô hình đối chứng và ghi chú bàn giao. | Đã ghi nhận phần dữ liệu và bộ phát hiện. Chi tiết bằng chứng có trong [hồ sơ bàn giao](../tv2/ban-giao-ngay-05.md). |
 | G2 · Cuối ngày 10 | TV3 → TV4 | Checkpoint DQN trên mô phỏng, cấu hình, seed, log, đường hội tụ và ghi chú về những lần chạy lỗi. | Dự kiến |
 | G3 · Cuối ngày 13 | TV4 → TV1 | Bảng đánh giá và ablation, phân tích lỗi, log chạy lại từ môi trường sạch và mô tả thực nghiệm. | Dự kiến |
 | G4 · Ngày 14 | TV1 và TV4 → Giảng viên | Báo cáo, slide, gói mã nguồn và bảng kế hoạch. | Dự kiến |
