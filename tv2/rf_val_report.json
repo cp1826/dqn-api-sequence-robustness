@@ -1,0 +1,46 @@
+{
+  "train_split": "detector_train",
+  "validation_split": "detector_val",
+  "splits_csv_sha256": "9503F046613E29C601C25EEC6F0597B576A8B8BD964282EE5317C8BB1FD67798",
+  "scaler_sha256": "A10E7CE57137A1114B63841B491196E857B76250E6C3F63F7695520AC71C0088",
+  "train_shape": [
+    8000,
+    306
+  ],
+  "validation_shape": [
+    2000,
+    306
+  ],
+  "feature_blocks": [
+    "mean",
+    "std",
+    "max"
+  ],
+  "rf_parameters": {
+    "n_estimators": 200,
+    "max_features": "sqrt",
+    "random_state": 0,
+    "n_jobs": 4
+  },
+  "malware_threshold": 0.5,
+  "fit_seconds": 1.22,
+  "software": {
+    "python": "3.14.8",
+    "numpy": "2.5.5",
+    "scikit_learn": "1.9.1",
+    "joblib": "1.6.0"
+  },
+  "confusion_matrix": {
+    "tn": 720,
+    "fp": 69,
+    "fn": 41,
+    "tp": 1170
+  },
+  "metrics": {
+    "accuracy": 0.945,
+    "malware_recall": 0.9661436829066887,
+    "fpr": 0.08745247148288973,
+    "roc_auc": 0.9888935287955045
+  },
+  "checkpoint_reload_verified": true
+}

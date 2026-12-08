@@ -1,0 +1,52 @@
+{
+  "splits_csv_sha256": "9503F046613E29C601C25EEC6F0597B576A8B8BD964282EE5317C8BB1FD67798",
+  "scaler_fit_split": "detector_train",
+  "scaler_fit_rows": 1319865,
+  "zero_variance_columns": 1,
+  "max_length": 200,
+  "features": 102,
+  "splits": {
+    "detector_train": {
+      "samples": 8000,
+      "benign": 3154,
+      "malicious": 4846,
+      "X_shape": [
+        8000,
+        200,
+        102
+      ],
+      "padded": 2693,
+      "truncated": 5299,
+      "exact_length": 8,
+      "original_length_median": 966.0
+    },
+    "detector_val": {
+      "samples": 2000,
+      "benign": 789,
+      "malicious": 1211,
+      "X_shape": [
+        2000,
+        200,
+        102
+      ],
+      "padded": 690,
+      "truncated": 1309,
+      "exact_length": 1,
+      "original_length_median": 885.5
+    },
+    "detector_test_may": {
+      "samples": 5000,
+      "benign": 2500,
+      "malicious": 2500,
+      "X_shape": [
+        5000,
+        200,
+        102
+      ],
+      "padded": 2288,
+      "truncated": 2710,
+      "exact_length": 2,
+      "original_length_median": 315.0
+    }
+  }
+}

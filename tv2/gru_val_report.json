@@ -1,0 +1,59 @@
+{
+  "train_split": "detector_train",
+  "validation_split": "detector_val",
+  "train_samples": 8000,
+  "validation_samples": 2000,
+  "splits_csv_sha256": "9503F046613E29C601C25EEC6F0597B576A8B8BD964282EE5317C8BB1FD67798",
+  "scaler_sha256": "A10E7CE57137A1114B63841B491196E857B76250E6C3F63F7695520AC71C0088",
+  "device": "cpu",
+  "pytorch_version": "2.15.0+cpu",
+  "seed": 0,
+  "model": {
+    "input_size": 102,
+    "hidden_size": 64
+  },
+  "batch_size": 64,
+  "learning_rate": 0.001,
+  "malware_threshold": 0.5,
+  "best_epoch": 5,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.46361455142498015,
+      "validation_loss": 0.3632148427963257
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.34156890606880186,
+      "validation_loss": 0.31606807732582093
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.3090756461620331,
+      "validation_loss": 0.31410533583164213
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.2668025654554367,
+      "validation_loss": 0.25762689757347107
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.2268036269545555,
+      "validation_loss": 0.2453901106119156
+    }
+  ],
+  "confusion_matrix": {
+    "tn": 695,
+    "fp": 94,
+    "fn": 99,
+    "tp": 1112
+  },
+  "metrics": {
+    "accuracy": 0.9035,
+    "malware_recall": 0.9182493806771264,
+    "fpr": 0.11913814955640051,
+    "roc_auc": 0.962469086186091
+  },
+  "checkpoint_reload_verified": true
+}

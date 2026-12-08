@@ -1,0 +1,15 @@
+Tong so mau: 15000
+So ten mau bi trung: 0
+
+Name                         Count
+----                         -----
+201704, detector_train, 0     3154
+201704, detector_train, 1     4846
+201704, detector_val, 0        789
+201704, detector_val, 1       1211
+201705, detector_test_may, 0  2500
+201705, detector_test_may, 1  2500
+
+
+
+SHA256 cua splits.csv: 9503F046613E29C601C25EEC6F0597B576A8B8BD964282EE5317C8BB1FD67798
