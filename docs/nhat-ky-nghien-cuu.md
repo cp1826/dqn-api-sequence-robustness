@@ -53,6 +53,10 @@ Sau mỗi ngày, ghi kết quả thực tế vào mục Nhật ký theo ngày v�
 
 ## Nhật ký theo ngày
 
+| Ngày | Người phụ trách | Ghi nhận |
+| --- | --- | --- |
+| 6 | TV3 | Đã có phần triển khai ban đầu của DQN. Xem [ghi nhận ngày 6](tv3/ngay-06.md) để đối chiếu bằng chứng và việc cần xác nhận. |
+
 Sao chép mẫu sau khi cập nhật. Dùng số ngày theo kế hoạch và ngày thực tế để nhóm dễ đối chiếu khi lịch thay đổi.
 
 ~~~markdown
